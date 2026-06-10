@@ -1,0 +1,6 @@
+2026/06/09-15:35:52.017 d41d Reusing MANIFEST /home/anish/Desktop/WhatsappBot/wa_chrome_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/06/09-15:35:52.021 d41d Recovering log #3
+2026/06/09-15:35:52.022 d41d Reusing old log /home/anish/Desktop/WhatsappBot/wa_chrome_profile/Default/Local Storage/leveldb/000003.log 
+2026/06/09-15:36:05.627 d41f Level-0 table #5: started
+2026/06/09-15:36:05.633 d41f Level-0 table #5: 20792 bytes OK
+2026/06/09-15:36:05.635 d41f Delete type=0 #3

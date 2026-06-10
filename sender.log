@@ -1,0 +1,221 @@
+14:58:30  INFO      Connecting to Google Sheets…
+14:58:32  INFO      Opened: Student Registry - 2.0
+14:58:33  INFO      TEST MODE — sheet: PD-TEST-PM  |  students: Student Sample, Umar Shiham
+14:58:34  INFO      PD-TEST-PM: 2 contact(s) collected
+14:59:07  INFO      Connecting to Google Sheets…
+14:59:08  INFO      Opened: Student Registry - 2.0
+14:59:09  INFO      TEST MODE — sheet: PD-TEST-PM  |  students: Student Sample, Umar Shiham
+14:59:09  INFO      PD-TEST-PM: 2 contact(s) collected
+14:59:12  INFO      Launching Chrome…
+14:59:12  INFO      ====== WebDriver manager ======
+14:59:12  INFO      Get LATEST chromedriver version for google-chrome
+14:59:13  INFO      WebDriver version 149.0.7827.55 selected
+14:59:13  INFO      Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/linux64/chromedriver-linux64.zip
+14:59:13  INFO      About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/linux64/chromedriver-linux64.zip
+14:59:13  INFO      Driver downloading response is 200
+14:59:15  INFO      Get LATEST chromedriver version for google-chrome
+14:59:15  INFO      Driver has been saved in cache [/home/anish/.wdm/drivers/chromedriver/linux64/149.0.7827.55]
+15:01:01  INFO      Connecting to Google Sheets…
+15:01:02  INFO      Opened: Student Registry - 2.0
+15:01:02  INFO      TEST MODE — sheet: PD-TEST-PM  |  students: Student Sample, Umar Shiham
+15:01:03  INFO      PD-TEST-PM: 2 contact(s) collected
+15:01:06  INFO      Launching Chrome…
+15:01:06  INFO      Browser binary found: /usr/bin/brave-browser
+15:01:06  INFO      ====== WebDriver manager ======
+15:01:06  INFO      Get LATEST chromedriver version for google-chrome
+15:01:06  INFO      WebDriver version 149.0.7827.55 selected
+15:01:06  INFO      Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/linux64/chromedriver-linux64.zip
+15:01:06  INFO      About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/linux64/chromedriver-linux64.zip
+15:01:06  INFO      Driver downloading response is 200
+15:01:08  INFO      Get LATEST chromedriver version for google-chrome
+15:01:08  INFO      Driver has been saved in cache [/home/anish/.wdm/drivers/chromedriver/linux64/149.0.7827.55]
+15:02:53  INFO      Connecting to Google Sheets…
+15:02:55  INFO      Opened: Student Registry - 2.0
+15:02:55  INFO      TEST MODE — sheet: PD-TEST-PM  |  students: Student Sample, Umar Shiham
+15:02:56  INFO      PD-TEST-PM: 2 contact(s) collected
+15:02:58  INFO      Launching Chrome…
+15:02:58  INFO      Browser binary found: /usr/bin/brave-browser
+15:02:58  INFO      Using browser binary: /usr/bin/brave-browser
+15:02:58  INFO      Browser version detected: 148.1.90.124 — pinning ChromeDriver to match
+15:02:58  INFO      ====== WebDriver manager ======
+15:04:35  INFO      Connecting to Google Sheets…
+15:04:37  INFO      Opened: Student Registry - 2.0
+15:04:38  INFO      TEST MODE — sheet: PD-TEST-PM  |  students: Student Sample, Umar Shiham
+15:04:39  INFO      PD-TEST-PM: 2 contact(s) collected
+15:04:40  INFO      Launching Chrome…
+15:04:40  INFO      Browser binary found: /usr/bin/brave-browser
+15:04:40  INFO      Using browser binary: /usr/bin/brave-browser
+15:04:40  INFO      Brave major version: 148 — will use major-only lookup
+15:04:40  INFO      ChromeDriver lookup version: 148
+15:04:40  INFO      ====== WebDriver manager ======
+15:04:41  INFO      WebDriver version 148.0.7778.178 selected
+15:04:41  INFO      Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/linux64/chromedriver-linux64.zip
+15:04:41  INFO      About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/linux64/chromedriver-linux64.zip
+15:04:41  INFO      Driver downloading response is 200
+15:04:43  INFO      Driver has been saved in cache [/home/anish/.wdm/drivers/chromedriver/linux64/148]
+15:04:50  INFO      Waiting for WhatsApp Web login…
+15:05:47  INFO      WhatsApp Web — logged in ✓
+15:06:05  INFO      
+──────────────────────────────────────────────────
+15:06:05  INFO      Sending to 2 contact(s)…
+15:06:05  INFO      ──────────────────────────────────────────────────
+
+15:06:05  INFO      [  1/2]  +94777193059  —  Mufeedha Fausz  (Umar Shiham)
+15:06:05  INFO              sheet: PD-TEST-PM
+15:06:05  INFO      
+── Message preview ──────────────────────────────
+15:06:05  INFO      Hi Mr/Mrs Mufeedha Fausz
+This is an automated message from Meu Labs. Please do not reply to this chat, as replies are not monitored.
+
+This is Meu Labs Team from Meu Labs. We kindly request you to enter Umar Shiham's details in the Google Form below. This helps us ensure a good and effective learning experience. Please fill out the form at your earliest convenience.
+https://script.google.com/macros/s/AKfycbyHK0jcMIW2REYXwfWJlXkUCkUWM9T4fbj4qK4W8T7RQ0HC8Q2bTjON-1M2InNABN6W/exec?name=Mufeedha+Fausz
+
+Thank you for your support.
+15:06:05  INFO      ─────────────────────────────────────────────────
+
+15:06:08  INFO        → Opening chat for +94777193059
+15:06:25  INFO        → Waiting for message input box…
+15:08:23  WARNING   Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153/window
+15:08:23  WARNING   Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153/window
+15:08:23  WARNING   Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153/window
+15:08:23  WARNING   Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153/window/handles
+15:08:23  WARNING   Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153/window/handles
+15:08:23  WARNING   Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153/window/handles
+15:08:23  INFO      Closing browser.
+15:08:23  WARNING   Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153
+15:08:23  WARNING   Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153
+15:08:23  WARNING   Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=34563): Failed to establish a new connection: [Errno 111] Connection refused")': /session/f1a2533cbfe77047510b351c29d79153
+15:08:40  INFO      Connecting to Google Sheets…
+15:08:42  INFO      Opened: Student Registry - 2.0
+15:08:43  INFO      TEST MODE — sheet: PD-TEST-PM  |  students: Student Sample, Umar Shiham
+15:08:43  INFO      PD-TEST-PM: 2 contact(s) collected
+15:08:45  INFO      Launching Chrome…
+15:08:45  INFO      Browser binary found: /usr/bin/brave-browser
+15:08:45  INFO      Using browser binary: /usr/bin/brave-browser
+15:08:45  INFO      Brave major version: 148 — will use major-only lookup
+15:08:45  INFO      ChromeDriver lookup version: 148
+15:08:45  INFO      ====== WebDriver manager ======
+15:08:46  INFO      WebDriver version 148.0.7778.178 selected
+15:08:46  INFO      Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/linux64/chromedriver-linux64.zip
+15:08:46  INFO      About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/linux64/chromedriver-linux64.zip
+15:08:46  INFO      Driver downloading response is 200
+15:08:47  INFO      Driver has been saved in cache [/home/anish/.wdm/drivers/chromedriver/linux64/148]
+15:08:58  INFO      Waiting for WhatsApp Web login…
+15:09:18  INFO      WhatsApp Web — logged in ✓
+15:09:26  INFO      
+──────────────────────────────────────────────────
+15:09:26  INFO      Sending to 2 contact(s)…
+15:09:26  INFO      ──────────────────────────────────────────────────
+
+15:09:26  INFO      [  1/2]  +94777193059  —  Mufeedha Fausz  (Umar Shiham)
+15:09:26  INFO              sheet: PD-TEST-PM
+15:09:26  INFO      
+── Message preview ──────────────────────────────
+15:09:26  INFO      Hi Mr/Mrs Mufeedha Fausz
+This is an automated message from Meu Labs. Please do not reply to this chat, as replies are not monitored.
+
+This is Meu Labs Team from Meu Labs. We kindly request you to enter Umar Shiham's details in the Google Form below. This helps us ensure a good and effective learning experience. Please fill out the form at your earliest convenience.
+https://script.google.com/macros/s/AKfycbyHK0jcMIW2REYXwfWJlXkUCkUWM9T4fbj4qK4W8T7RQ0HC8Q2bTjON-1M2InNABN6W/exec?name=Mufeedha+Fausz
+
+Thank you for your support.
+15:09:26  INFO      ─────────────────────────────────────────────────
+
+15:09:26  INFO        → Opening chat for +94777193059
+15:09:32  INFO        → Waiting for message input box…
+15:09:48  INFO        → Message pre-filled in input box ✓
+15:09:50  INFO        → Pressing Enter to send…
+15:10:04  WARNING     → Send tick not confirmed within 10s (may still have sent)
+15:10:04  INFO              ✅  Sent successfully
+15:10:04  INFO              ⏳  Waiting 35s before next message…
+
+15:10:39  INFO      [  2/2]  +94777193059  —  Milanka Colombage  (Student Sample)
+15:10:39  INFO              sheet: PD-TEST-PM
+15:10:39  INFO      
+── Message preview ──────────────────────────────
+15:10:39  INFO      Hi Mr/Mrs Milanka Colombage
+This is an automated message from Meu Labs. Please do not reply to this chat, as replies are not monitored.
+
+This is Meu Labs Team from Meu Labs. We kindly request you to enter Student Sample's details in the Google Form below. This helps us ensure a good and effective learning experience. Please fill out the form at your earliest convenience.
+https://script.google.com/macros/s/AKfycbyHK0jcMIW2REYXwfWJlXkUCkUWM9T4fbj4qK4W8T7RQ0HC8Q2bTjON-1M2InNABN6W/exec?name=Milanka+Colombage
+
+Thank you for your support.
+15:10:39  INFO      ─────────────────────────────────────────────────
+
+15:10:39  INFO        → Opening chat for +94777193059
+15:10:43  INFO        → Waiting for message input box…
+15:10:55  INFO        → Message pre-filled in input box ✓
+15:10:58  INFO        → Pressing Enter to send…
+15:11:12  WARNING     → Send tick not confirmed within 10s (may still have sent)
+15:11:12  INFO              ✅  Sent successfully
+15:11:12  INFO      
+══════════════════════════════════════════════════
+15:11:12  INFO      Done.  ✅ Sent: 2  |  ❌ Failed: 0
+15:11:12  INFO      ══════════════════════════════════════════════════
+15:11:12  INFO      Closing browser.
+15:35:40  INFO      Connecting to Google Sheets…
+15:35:44  INFO      Opened: Student Registry - 2.0
+15:35:45  INFO      TEST MODE — sheet: PD-TEST-PM  |  students: Student Sample, Umar Shiham
+15:35:46  INFO      PD-TEST-PM: 2 contact(s) collected
+15:35:48  INFO      Launching Chrome…
+15:35:48  INFO      Browser binary found: /usr/bin/brave-browser
+15:35:48  INFO      Using browser binary: /usr/bin/brave-browser
+15:35:48  INFO      Brave major version: 148 — will use major-only lookup
+15:35:48  INFO      ChromeDriver lookup version: 148
+15:35:48  INFO      ====== WebDriver manager ======
+15:35:49  INFO      WebDriver version 148.0.7778.178 selected
+15:35:49  INFO      Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/linux64/chromedriver-linux64.zip
+15:35:49  INFO      About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/linux64/chromedriver-linux64.zip
+15:35:49  INFO      Driver downloading response is 200
+15:35:51  INFO      Driver has been saved in cache [/home/anish/.wdm/drivers/chromedriver/linux64/148]
+15:35:55  INFO      Waiting for WhatsApp Web login…
+15:36:00  INFO      WhatsApp Web — logged in ✓
+15:36:31  INFO      
+──────────────────────────────────────────────────
+15:36:31  INFO      Sending to 2 contact(s)…
+15:36:31  INFO      ──────────────────────────────────────────────────
+
+15:36:31  INFO      [  1/2]  +94777193059  —  Mufeedha Fausz  (Umar Shiham)
+15:36:31  INFO              sheet: PD-TEST-PM
+15:36:31  INFO      
+── Message preview ──────────────────────────────
+15:36:31  INFO      Hi Mr/Mrs Mufeedha Fausz
+This is an automated message from Meu Labs. Please do not reply to this chat, as replies are not monitored.
+
+This is Meu Labs Team from Meu Labs. We kindly request you to enter Umar Shiham's details in the Google Form below. This helps us ensure a good and effective learning experience. Please fill out the form at your earliest convenience.
+https://script.google.com/macros/s/AKfycbyHK0jcMIW2REYXwfWJlXkUCkUWM9T4fbj4qK4W8T7RQ0HC8Q2bTjON-1M2InNABN6W/exec?name=Mufeedha+Fausz
+
+Thank you for your support.
+15:36:31  INFO      ─────────────────────────────────────────────────
+
+15:36:31  INFO        → Opening chat for +94777193059
+15:36:33  INFO        → Waiting for message input box…
+15:36:44  INFO        → Message pre-filled in input box ✓
+15:36:45  INFO        → Pressing Enter to send…
+15:36:59  WARNING     → Send tick not confirmed within 10s (may still have sent)
+15:36:59  INFO              ✅  Sent successfully
+15:36:59  INFO              ⏳  Waiting 35s before next message…
+
+15:37:34  INFO      [  2/2]  +94777193059  —  Milanka Colombage  (Student Sample)
+15:37:34  INFO              sheet: PD-TEST-PM
+15:37:34  INFO      
+── Message preview ──────────────────────────────
+15:37:34  INFO      Hi Mr/Mrs Milanka Colombage
+This is an automated message from Meu Labs. Please do not reply to this chat, as replies are not monitored.
+
+This is Meu Labs Team from Meu Labs. We kindly request you to enter Student Sample's details in the Google Form below. This helps us ensure a good and effective learning experience. Please fill out the form at your earliest convenience.
+https://script.google.com/macros/s/AKfycbyHK0jcMIW2REYXwfWJlXkUCkUWM9T4fbj4qK4W8T7RQ0HC8Q2bTjON-1M2InNABN6W/exec?name=Milanka+Colombage
+
+Thank you for your support.
+15:37:34  INFO      ─────────────────────────────────────────────────
+
+15:37:34  INFO        → Opening chat for +94777193059
+15:37:37  INFO        → Waiting for message input box…
+15:37:45  INFO        → Message pre-filled in input box ✓
+15:37:46  INFO        → Pressing Enter to send…
+15:38:00  WARNING     → Send tick not confirmed within 10s (may still have sent)
+15:38:00  INFO              ✅  Sent successfully
+15:38:00  INFO      
+══════════════════════════════════════════════════
+15:38:00  INFO      Done.  ✅ Sent: 2  |  ❌ Failed: 0
+15:38:00  INFO      ══════════════════════════════════════════════════
+15:38:00  INFO      Closing browser.
